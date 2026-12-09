@@ -260,7 +260,7 @@ h1 > span:nth-child(2) > span { color: var(--muted); animation-delay: .45s; }
   .site-header nav a:not(.nav-mail) { display: none; }
   .nav-mail { padding: 0 14px; font-size: .875rem; }
   .hero { padding-bottom: 12px; }
-  .reel { height: auto; aspect-ratio: 4 / 5; max-height: calc(100svh - var(--header) - 60px); min-height: 380px; }
+  .reel { height: max(380px, min(calc((100vw - 2 * var(--gutter)) * 1.25), calc(100svh - var(--header) - 60px))); }
   .reel-shade { background: linear-gradient(to top, #10110ff2 0%, #10110fa6 30%, #10110f00 62%); }
   .hero-copy { left: 16px; right: 16px; bottom: 64px; }
   h1 { font-size: clamp(2.6rem, 13vw, 4.6rem); }
